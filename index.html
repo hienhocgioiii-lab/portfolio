@@ -253,6 +253,20 @@
   .yt-frame{display:block;width:100%;aspect-ratio:16/9;border:0}
   .gd-credit{padding:clamp(28px,4vw,48px) var(--gutter) 0;font-size:13px;line-height:1.5;opacity:.75;max-width:900px}
   .gd-credit a{text-decoration:underline;text-underline-offset:3px}
+
+  /* flows: inline, consistent with draft panel */
+  .flows{position:static;z-index:auto;background:none;color:inherit;margin:44px 0 0!important;padding:0}
+  .flow{padding:0 0 40px}
+  .flow-h{padding:0;margin-bottom:0}
+  .flow-h h4{font-size:22px;letter-spacing:-.01em;margin:0}
+  .flow-h p{color:var(--mid);font-size:16px;max-width:none}
+  .strip{background:#1d1d1d;margin:18px 0 0;padding:clamp(16px,2.4vw,32px);display:flex;gap:clamp(10px,1.6vw,22px);justify-content:center;overflow-x:auto;scroll-snap-type:none}
+  .strip figure{flex:1 1 0;min-width:0;max-width:150px;margin:0;container-type:inline-size;--w:100cqw}
+  .strip .phone{width:100%;border-radius:15cqw;padding:3.5cqw;background:#2c2c2c}
+  .strip .phone img{border-radius:11.5cqw}
+  .strip .phone::after{top:6.5cqw;height:7.5cqw}
+  .strip figcaption{color:#bbb;font-size:12px;margin-top:12px;max-width:none}
+  @media (max-width:700px){.strip{justify-content:flex-start}.strip figure{flex:0 0 130px}}
 </style>
 </head>
 <body>
