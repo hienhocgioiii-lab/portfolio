@@ -137,6 +137,14 @@
   .cs-sec p{font-size:17px;line-height:1.55;max-width:760px;margin-bottom:14px;color:#262626}
   .cs-sec p b{color:#000}
 
+  .ef-car{position:relative;margin:26px 0 0}
+  .ef-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:#bbb transparent}
+  .ef-track figure{flex:none;height:min(52vh,460px);margin:0;scroll-snap-align:start;cursor:zoom-in}
+  .ef-track img{height:calc(100% - 28px);width:auto;display:block;background:#F2F2F0;border:1px solid #e6e6e6}
+  .ef-track figcaption{font-family:var(--mono);font-size:11px;color:var(--mid);padding-top:10px}
+  .ef-car-nav{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+  .ef-car-nav button{width:44px;height:44px;border-radius:50%;border:1px solid #0B0B0B;background:#fff;font-size:18px;cursor:pointer}
+  .ef-car-nav button:hover{background:#0B0B0B;color:#fff}
   .cs-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0}
   .cs-card{background:var(--g);padding:22px;font-size:15px;line-height:1.5}
   .cs-card b{display:block;font-size:17px;margin-bottom:6px}
@@ -567,6 +575,214 @@
 <div class="lb" id="lb"><img alt=""></div>
 </template>
 
+<template id="tpl-everframe">
+<article class="cs">
+  <header class="cs-hero">
+    <div class="l">
+      <div>
+        <div class="cs-kicker">UX/UI Case Study · Smart Glasses + iOS App</div>
+        <h1>Everframe</h1>
+        <p class="tag">Smart glasses and a companion app for people with myopia. The lenses adapt to rain, fog, sun and screens, and the prescription can be adjusted as your eyes change.</p>
+      </div>
+      <div class="cs-meta">
+        <div><b>Role</b>UX/UI designer (individual project): research, interviews, persona, flows, UI, 3D model, prototype and testing</div>
+        <div><b>Context</b>DES3201 UX/UI Design 1, Temple University · Fall 2026</div>
+        <div><b>Tools</b>Figma, FigJam, Figma Slides, Three.js</div>
+        <div><b>Deliverables</b>2 interviews, competitor analysis, persona, user flow, design system, clickable prototype, 3D glasses, usability test with 5 users</div>
+      </div>
+    </div>
+    <div class="r"><img src="img/everframe/cover.webp" alt="Everframe glasses with the Home and Outdoor mode screens"></div>
+  </header>
+
+  <div class="cs-body">
+    <nav class="cs-nav" aria-label="Case study sections">
+      <a href="#everframe" data-t="ef-context"><span>01</span>Context</a>
+      <a href="#everframe" data-t="ef-research"><span>02</span>Research</a>
+      <a href="#everframe" data-t="ef-define"><span>03</span>Define</a>
+      <a href="#everframe" data-t="ef-ideate"><span>04</span>Ideate</a>
+      <a href="#everframe" data-t="ef-solution"><span>05</span>Solution</a>
+      <a href="#everframe" data-t="ef-test"><span>06</span>Testing</a>
+      <a href="#everframe" data-t="ef-iterate"><span>07</span>Iterate</a>
+      <a href="#everframe" data-t="ef-reflect"><span>08</span>Reflection</a>
+      <a href="#everframe" data-t="ef-boards"><span>09</span>Process boards</a>
+    </nav>
+    <div class="cs-main">
+
+      <section class="cs-sec" id="ef-context">
+        <div class="cs-num">01 · Context</div>
+        <h2>Glasses fix blurry vision, but only when they work.</h2>
+        <p>Myopia, or nearsightedness, means you can see things up close clearly, but things far away look blurry. The eye is a little too long, so light focuses in front of the retina instead of on it. Glasses move that focus back, but the condition often gets worse in teens and young adults, so prescriptions keep changing.</p>
+        <div class="cs-stats">
+          <div><strong>40%+</strong><span>of people in the U.S. are nearsighted</span><em>Cleveland Clinic</em></div>
+          <div><strong>~50%</strong><span>of the world is expected to be myopic by 2050</span><em>Holden et al., 2016</em></div>
+          <div><strong>96%</strong><span>of 19-year-old men in Seoul are myopic</span><em>Scientific Reports, 2023</em></div>
+          <div><strong>8–10 hrs</strong><span>a day on screens for the students I interviewed</span><em>Interviews</em></div>
+        </div>
+        <h3>Everyday moments still take clear vision away</h3>
+        <div class="cs-3">
+          <div class="cs-card"><span class="n">01</span><b>Rain and fog</b>Water and condensation cover the lenses, so riders have to stop and wait.</div>
+          <div class="cs-card"><span class="n">02</span><b>Sweat and screens</b>Lenses blur during sports, and long screen days strain tired eyes.</div>
+          <div class="cs-card"><span class="n">03</span><b>Changing prescriptions</b>A new pair every few months gets expensive, and one broken pair leaves you with nothing.</div>
+        </div>
+        <div class="cs-hmw"><small>Design question</small><p>What if glasses could adapt to the situation, instead of the person adapting to their glasses?</p></div>
+      </section>
+
+      <section class="cs-sec" id="ef-research">
+        <div class="cs-num">02 · Research</div>
+        <h2>Three methods that checked each other.</h2>
+        <ol class="cs-steps" style="grid-template-columns:repeat(3,1fr)">
+          <li><b>Literature review</b>Clinical and peer-reviewed sources pointed to gaps in correction: the moments when glasses do not work when people need them.</li>
+          <li><b>Interviews</b>Two 21-year-old students who have worn glasses since childhood: Chen in Taiwan and Dan in Vietnam.</li>
+          <li><b>Affinity map</b>Their answers grouped into themes, then combined into one persona.</li>
+        </ol>
+        <p class="cs-quote">“When it’s raining it gets caught in my glasses. I have to stop and wait.”</p>
+        <p>Chen and Dan were interviewed separately, yet both described the same moment almost word for word: riding a motorcycle in the rain and pulling over until they could see again. Both also spend most of their day on screens, often in the dark.</p>
+        <h3>Competitors fix the lens, not the moment</h3>
+        <div class="cs-wrap"><table class="cs-table">
+          <tr><th></th><th>What it does</th><th>Who it is for</th><th class="hl">Handles rain and fog</th></tr>
+          <tr><td>Envision Glasses</td><td>Reads text and describes surroundings aloud</td><td>Blind and low-vision users</td><td class="hl">No</td></tr>
+          <tr><td>HOYA MiYOSMART</td><td>Lenses that slow myopia</td><td>Children</td><td class="hl">No</td></tr>
+          <tr><td>ViXion01</td><td>Auto-focus lenses</td><td>People switching near and far</td><td class="hl">No</td></tr>
+          <tr><td>Everframe</td><td>Modes that adapt to weather and screens</td><td>Everyday glasses wearers</td><td class="hl"><b>Yes</b></td></tr>
+        </table></div>
+      </section>
+
+      <section class="cs-sec" id="ef-define">
+        <div class="cs-num">03 · Define</div>
+        <h2>One persona, one moment to design for.</h2>
+        <div class="cs-insight"><div class="big">C</div><div><b>Colin, 21 · tech student · rides a motorcycle</b><p>“I can see, kinda.” Colin has worn glasses since he was a kid and spends 8 to 10 hours a day on screens. He wants to see clearly without stopping, without a backup pair, and without buying new glasses every six months.</p></div></div>
+        <div class="cs-3">
+          <div class="cs-card"><span class="n">Goal</span><b>Ride in the rain</b>Keep riding without pulling over to wipe his lenses.</div>
+          <div class="cs-card"><span class="n">Goal</span><b>One pair that lasts</b>Glasses that keep up as his prescription changes.</div>
+          <div class="cs-card"><span class="n">Goal</span><b>Rest his eyes</b>Help during long screen days and at night.</div>
+        </div>
+        <p style="font-size:13px;color:#777">Limitation: both interviewees were male tech students who ride motorcycles. Future research should include people of different ages and lifestyles.</p>
+      </section>
+
+      <section class="cs-sec" id="ef-ideate">
+        <div class="cs-num">04 · Ideate</div>
+        <h2>Never stop to see clearly.</h2>
+        <p>In an ideation workshop, my team generated ideas around moments when glasses fail, and rain kept coming back. From there I set a value proposition and a calm, minimal, reliable and modern brand: black and white only, with a dial as the main control.</p>
+        <h3>Main task: switch to Rain mode</h3>
+        <ol class="cs-steps">
+          <li><b>Rain starts</b>Water hits the lenses mid-ride.</li>
+          <li><b>Press the temple once</b>No need to take out the phone.</li>
+          <li><b>Vibration confirms</b>A short buzz means Rain mode is on.</li>
+          <li><b>Keep riding</b>The lenses clear and adjust.</li>
+        </ol>
+        <p>The same task also works from the app: open Home, tap Outdoor, and the lenses switch to match the weather. Low-fidelity wireframes planned each screen around a real task before any visual style was added.</p>
+      </section>
+
+      <section class="cs-sec" id="ef-solution">
+        <div class="cs-num">05 · Solution</div>
+        <h2>Two controls on the temple, one calm app.</h2>
+        <p>Everframe has a slim, round acetate frame inspired by the Gentle Monster Milan A 01. Two controls are built into the right temple: a long one that slides to adjust the prescription by 0.25, and a short one pressed 1, 2 or 3 times to switch between Rain, Sun and Screen modes.</p>
+        <div style="margin:26px 0 8px">
+          <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding:0 0 10px"><span>Live: the 3D glasses</span><span>Drag to turn · try the buttons</span></div>
+          <iframe src="interactive/everframe-glasses.html" title="Everframe 3D glasses" style="display:block;width:100%;height:min(70vh,620px);border:0;background:#F2F2F0"></iframe>
+        </div>
+
+        <div class="flows">
+          <div class="flow">
+            <div class="flow-h"><h4>Control the glasses</h4><p>Home shows every mode in one tap. Outdoor reacts to the weather.</p></div>
+            <div class="strip">
+              <figure><div class="phone"><img src="img/everframe/home.webp" alt="Home: Glass 1 with four modes and screen time" loading="lazy"></div><figcaption><span>01</span>Home: every mode at a glance</figcaption></figure>
+              <figure><div class="phone"><img src="img/everframe/rain.webp" alt="Outdoor mode on for light rain" loading="lazy"></div><figcaption><span>02</span>Outdoor: switches with the weather</figcaption></figure>
+              <figure><div class="phone"><img src="img/everframe/fog.webp" alt="Outdoor mode in fog" loading="lazy"></div><figcaption><span>03</span>Fog: boosts contrast</figcaption></figure>
+              <figure><div class="phone"><img src="img/everframe/alert.webp" alt="First-time tip explaining Focus mode" loading="lazy"></div><figcaption><span>04</span>First-time tip for each mode</figcaption></figure>
+            </div>
+          </div>
+          <div class="flow">
+            <div class="flow-h"><h4>Adjust your prescription</h4><p>Pick an eye and turn a large dial, 0.25 per click.</p></div>
+            <div class="strip">
+              <figure><div class="phone"><img src="img/everframe/rxmode.webp" alt="Prescription overview for both eyes" loading="lazy"></div><figcaption><span>01</span>Both eyes in one place</figcaption></figure>
+              <figure><div class="phone"><img src="img/everframe/rxleft.webp" alt="Dial set to -1.50 for the left eye" loading="lazy"></div><figcaption><span>02</span>Turn the dial for each eye</figcaption></figure>
+            </div>
+          </div>
+          <div class="flow">
+            <div class="flow-h"><h4>Shortcuts and screen time</h4><p>Choose what each temple press does, and set limits for long screen days.</p></div>
+            <div class="strip">
+              <figure><div class="phone"><img src="img/everframe/temple.webp" alt="Temple buttons settings" loading="lazy"></div><figcaption><span>01</span>Map 1×, 2×, 3× presses</figcaption></figure>
+              <figure><div class="phone"><img src="img/everframe/shortcut1.webp" alt="Choose an action for one press" loading="lazy"></div><figcaption><span>02</span>Pick an action per press</figcaption></figure>
+              <figure><div class="phone"><img src="img/everframe/screentime.webp" alt="Screen time by day and most used apps" loading="lazy"></div><figcaption><span>03</span>Screen time by day</figcaption></figure>
+              <figure><div class="phone"><img src="img/everframe/limit.webp" alt="App limit with a time picker" loading="lazy"></div><figcaption><span>04</span>App limits</figcaption></figure>
+              <figure><div class="phone"><img src="img/everframe/profile.webp" alt="Profile with eye care and glasses" loading="lazy"></div><figcaption><span>05</span>Profile: eye care + glasses</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-sec" id="ef-test">
+        <div class="cs-num">06 · Testing</div>
+        <h2>The feature I was most sure about was the one nobody understood.</h2>
+        <p>I ran a usability test with five people who wear glasses. Each session lasted about 15 minutes, with six tasks, such as preparing the glasses for rain, updating a prescription and setting a shortcut. Participants thought aloud and rated how easy each task felt.</p>
+        <div class="cs-stats" style="grid-template-columns:repeat(3,1fr)">
+          <div><strong>5 / 5</strong><span>found Rain mode, prescription and screen time quickly</span></div>
+          <div><strong>4 / 5</strong><span>did not understand the 1×, 2×, 3× temple shortcut</span></div>
+          <div><strong>3 / 5</strong><span>mixed up Focus and Night Light</span></div>
+        </div>
+        <p class="cs-quote">“Whoa, I don’t get it.”</p>
+        <p>The Home screen worked. The problems were about teaching: labels that did not explain what a mode does, a gesture that only made sense to me because I designed it, and a gradient background that lowered contrast.</p>
+      </section>
+
+      <section class="cs-sec" id="ef-iterate">
+        <div class="cs-num">07 · Iterate</div>
+        <h2>Every change came from a participant.</h2>
+        <div class="cs-wrap"><table class="cs-table">
+          <tr><th>What we saw</th><th class="hl">What I changed</th></tr>
+          <tr><td>Shortcut presses were a mystery</td><td class="hl">A first-time tip for every mode, clear labels and a different vibration for each press</td></tr>
+          <tr><td>Focus and Night Light were confused</td><td class="hl">A one-line explanation under each mode</td></tr>
+          <tr><td>Gradient lowered contrast</td><td class="hl">Removed the gradient; text now passes WCAG AA</td></tr>
+          <tr><td>Dial and tab bar were hard to see</td><td class="hl">A white high-contrast dial and a raised tab bar with a clear edge</td></tr>
+          <tr><td>Small targets</td><td class="hl">Bigger rows and buttons; each eye card opens its own dial</td></tr>
+        </table></div>
+        <div class="cs-board" data-lb style="background:#F2F2F0;padding:0"><img src="img/everframe/before-after.webp" alt="Before and after: old gradient screens on the left, revised high-contrast screens on the right"></div>
+        <div class="cs-cap">Before (left) and after (right)</div>
+      </section>
+
+      <section class="cs-sec" id="ef-reflect">
+        <div class="cs-num">08 · Reflection</div>
+        <h2>Key learnings.</h2>
+        <div class="cs-3">
+          <div class="cs-card"><b>Obvious to me is not obvious to users.</b>I designed the temple shortcut, so it felt clear. Watching people get stuck, instead of explaining it, is what fixed it.</div>
+          <div class="cs-card"><b>Let data lead.</b>Research chose the problem, testing shaped the solution, and every major change came from something a participant did or said.</div>
+          <div class="cs-card"><b>Small gaps, large scale.</b>Glasses are one of the most common assistive tools in the world. Designing for their everyday failures is accessibility at a very large scale.</div>
+        </div>
+        <div class="cs-board" data-lb style="background:#F2F2F0;padding:0"><img src="img/everframe/final-pair.webp" alt="Final screens: the Focus mode tip and Screen time"></div>
+      </section>
+
+      <section class="cs-sec" id="ef-boards">
+        <div class="cs-num">09 · Process boards</div>
+        <h2>From the Figma and FigJam files.</h2>
+        <p>The working boards behind each step. Scroll sideways, and click a board to open it.</p>
+        <div class="ef-car">
+          <div class="ef-track">
+            <figure data-lb><img src="img/everframe/sketch.webp" alt="First sketch of the glasses and temple controls"><figcaption>First sketch</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-ideation.webp" alt="Ideation workshop board"><figcaption>Ideation workshop</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-comp.webp" alt="Competitor analysis table"><figcaption>Competitor analysis</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-persona.webp" alt="Persona: Colin"><figcaption>Persona</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-mood.webp" alt="Value proposition and moodboard"><figcaption>Value prop + moodboard</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-flow.webp" alt="User types and user flow"><figcaption>User types + flow</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-wire.webp" alt="Low-fidelity wireframes"><figcaption>Wireframes</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-ds.webp" alt="Design system components"><figcaption>Components</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-colors.webp" alt="Color styles and accessibility"><figcaption>Colors + accessibility</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-type.webp" alt="Type styles"><figcaption>Type</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-testplan.webp" alt="Usability test plan"><figcaption>Test plan</figcaption></figure>
+            <figure data-lb><img src="img/everframe/board-affinity.webp" alt="Affinity map of test findings"><figcaption>Affinity map</figcaption></figure>
+          </div>
+          <div class="ef-car-nav">
+            <button type="button" aria-label="Previous board" onclick="var t=this.closest('.ef-car').querySelector('.ef-track');t.scrollBy({left:-t.clientWidth*.8,behavior:'smooth'})">←</button>
+            <button type="button" aria-label="Next board" onclick="var t=this.closest('.ef-car').querySelector('.ef-track');t.scrollBy({left:t.clientWidth*.8,behavior:'smooth'})">→</button>
+          </div>
+        </div>
+        <p style="font-size:13px;color:#777;margin-top:28px">Sources: Cleveland Clinic, “Myopia (Nearsightedness)”; Holden, B. A., et al. (2016), Ophthalmology; Scientific Reports (2023). Competitors: Envision, HOYA MiYOSMART, ViXion. Frame inspired by Gentle Monster Milan A 01.</p>
+      </section>
+    </div>
+  </div>
+</article>
+<div class="lb" id="lb"><img alt=""></div>
+</template>
+
 <template id="tpl-ask-sfs">
 <article class="cs">
   <header class="cs-hero">
@@ -892,6 +1108,12 @@ const PROJECTS = [
     lead:"", scope:["Research","UX/UI Design","AI Prototype"], rows:[], story:[], rows2:[],
   },
   {
+    id:"everframe", title:"Everframe", year:"2026", motif:"lens",
+    c:{bg:"#FFFFFF", fg:"#000000", a:"#000000", b:"#FFFFFF", c:"#9A9A9A"},
+    cover:"img/everframe/cover.webp", hero:"", layout:"case",
+    lead:"", scope:["UX Research","UI Design","3D Concept","Usability Testing"], rows:[], story:[], rows2:[],
+  },
+  {
     id:"science-history", title:"Museum Web Redesign", short:"Museum Web Redesign", year:"2026", motif:"ab",
     c:{bg:"#000000", fg:"#FFFFFF", a:"#FFFFFF", b:"#EDEDED", c:"#4A4A4A"},
     cover:"img/shi/cover.webp", hero:"", layout:"case",
@@ -908,20 +1130,6 @@ const PROJECTS = [
   {id:"album-cover",title:"Album Cover",year:"2026",layout:"gd",cover:"img/gd/album-mock.webp",c:{bg:"#000000",fg:"#FFFFFF"},lead:"is a cover for Piano Sonata No. 1 in F minor: II. Adagio, a calm, emotional classical piece, built to feel timeless and modern at once.",scope:["Album Art", "Photo Compositing", "Typography"],tools:"Photoshop",narrow:false,rows:[[{"src": "img/gd/album-mock.webp", "r": 1.0}],[{"src": "img/gd/album-2.webp", "r": 1.0}]],story:[]},
   {id:"phucs-story",title:"Phuc's Story",short:"Phuc's Story (Documentary)",year:"2025",layout:"gd",yt:"17kEkbEIrBg",cover:"img/doc/thumb.webp",c:{bg:"#000000",fg:"#FFFFFF"},lead:"is a short documentary about studying abroad. Phuc shares his personal experience: the challenges he faced, the opportunities he discovered, and the lessons he learned along the way.",scope:["Documentary","Filming","Editing"],tools:"Premiere Pro · After Effects",narrow:false,rows:[[{"src": "img/doc/street.webp", "r": 2.275}], [{"src": "img/doc/interview.webp", "r": 2.275}, {"src": "img/doc/laundry.webp", "r": 2.279}], [{"src": "img/doc/elevator.webp", "r": 2.275}, {"src": "img/doc/interview2.webp", "r": 2.275}]],story:[]},
   {id:"icons-pattern",title:"Icons & Pattern",year:"2026",layout:"gd",cover:"img/gd/icons-tote.webp",c:{bg:"#000000",fg:"#FFFFFF"},lead:"is a set of animal icons that becomes a repeating pattern. Each group member drew one icon; mine was the clown fish.",scope:["Iconography", "Pattern Design", "Mockup"],tools:"Illustrator \u00b7 Photoshop",narrow:false,rows:[[{"src": "img/gd/icons-tote.webp", "r": 1.5}], [{"src": "img/gd/icons-hoodie.webp", "r": 0.75}, {"src": "img/gd/icons-pattern.webp", "r": 1.0}], [{"src": "img/gd/icons-clownfish.webp", "r": 1.0}, {"src": "img/gd/icons-seahorse.webp", "r": 1.0}, {"src": "img/gd/icons-clam.webp", "r": 1.0}]],credit:"Icons: clown fish by Bob Duong \u00b7 seahorse by Delia Riley \u00b7 clam by Riley Ivanitski.",story:[{"h": "One Style, Many Hands", "p": "Every icon was built in Illustrator with Shape Builder and Pathfinder, keeping one consistent style across the set. I combined my clown fish with the group's icons and played with scale, rotation and spacing until the pattern felt balanced, then tested it on tote bag and hoodie mockups in Photoshop."}]},
-  {
-    id:"myopia", title:"The Myopia Project", soon:true, year:"2026", motif:"lens",
-    c:{bg:"#FFFFFF", fg:"#000000", a:"#000000", b:"#FFFFFF", c:"#9A9A9A"},
-    cover:"img/soon.webp", hero:"",
-    lead:"is an ideation study for a glasses concept, helping people feel comfortable and confident with their glasses on or off. Made with Nick.",
-    scope:["Research","Competitor Analysis","Ideation","Concept Design"],
-    rows:[
-      [{w:36,label:"Ideation wall",src:""},{w:32,label:"Competitor map",src:""},{w:32,label:"Concept sketches",src:""}],
-    ],
-    story:[
-      {h:"Clear Either Way", p:"Most eyewear brands sell frames. We started with the wearer instead: the moments people take their glasses off, put them back on, or feel self-conscious about them. The workshop moved from interviews and competitor analysis into rapid concepts aimed at comfort in both states."},
-    ],
-    rows2:[],
-  },
 ];
 
 /* ---------- generative placeholder art (replaced by real images) ---------- */
