@@ -689,6 +689,159 @@
 <div class="lb" id="lb"><img alt=""></div>
 </template>
 
+<template id="tpl-science-history">
+<article class="cs">
+  <header class="cs-hero">
+    <div class="l">
+      <div>
+        <div class="cs-kicker">UX/UI Design · Team project · Website redesign + A/B testing</div>
+        <h1>Museum Web Redesign</h1>
+        <p class="tag">A redesign of the Science History Institute website in Philadelphia. Our goal was for the site to show the current exhibition first and work well on a phone, so it gives people another reason to visit.</p>
+      </div>
+      <div class="cs-meta">
+        <div><b>Team</b>Andrew Chheng, Nick Tran, The Hien (Bob) Duong</div>
+        <div><b>Context</b>UX/UI design course · Fall 2026</div>
+        <div><b>My role</b>Research, UX/UI design in Figma, style guide and prototype</div>
+        <div><b>Built</b>Desktop + mobile landing page, style guide, interactive Figma prototype</div>
+      </div>
+    </div>
+    <div class="r"><img src="img/shi/cover.webp" alt="Redesigned Science History Institute mobile screens"></div>
+  </header>
+
+  <div class="cs-body">
+    <nav class="cs-nav" aria-label="Case study sections">
+      <a href="#science-history" data-t="shi-problem"><span>01</span>Problem</a>
+      <a href="#science-history" data-t="shi-research"><span>02</span>Research</a>
+      <a href="#science-history" data-t="shi-before"><span>03</span>The current site</a>
+      <a href="#science-history" data-t="shi-system"><span>04</span>Style guide</a>
+      <a href="#science-history" data-t="shi-desktop"><span>05</span>Desktop</a>
+      <a href="#science-history" data-t="shi-mobile"><span>06</span>Mobile</a>
+      <a href="#science-history" data-t="shi-ab"><span>07</span>A/B versions</a>
+      <a href="#science-history" data-t="shi-iterate"><span>08</span>Critique &amp; iterations</a>
+      <a href="#science-history" data-t="shi-next"><span>09</span>What's next</a>
+    </nav>
+
+    <div class="cs-main">
+      <section class="cs-sec" id="shi-problem">
+        <div class="cs-num">01 · Problem</div>
+        <h2>Many visitors decide to come in because of the art outside. The website does not reflect that.</h2>
+        <p>Most visitors to the Science History Institute are young first-time visitors who notice the exhibition ads and the art outside the building. Online, the site is mostly long text, breaks on phones, and makes people search for what they need most: hours, admission and the current exhibition.</p>
+        <div class="cs-hmw"><small>How might we</small><p>How might we make the current exhibition visible right away and make the pictures a central part of the site, so the website becomes another reason to visit?</p></div>
+      </section>
+
+      <section class="cs-sec" id="shi-research">
+        <div class="cs-num">02 · Research</div>
+        <h2>We interviewed museum staff and visitors.</h2>
+        <p>We spoke with two people at the museum, Laura and Leo, about who visits and why, and we watched three visitors use the current site. We mapped what they said, did, thought and felt in FigJam.</p>
+        <div class="cs-stats">
+          <div><strong>20–30</strong><span>average visitor age; mostly young adults and college students</span><em>Staff interview</em></div>
+          <div><strong>5–10</strong><span>minutes is a typical visit</span><em>Staff interview</em></div>
+          <div><strong>Most</strong><span>visitors are first-timers brought in by the art and ads outside</span><em>Staff interview</em></div>
+          <div><strong>3</strong><span>visitors tested the current website</span><em>User interviews</em></div>
+        </div>
+        <div class="cs-3">
+          <div class="cs-card"><span class="n">Problem 01</span><b>Broken on mobile</b>Overlapping text and layout problems made the mobile site hard to read and hard to navigate. &ldquo;Why does it look weird on my phone?&rdquo;</div>
+          <div class="cs-card"><span class="n">Problem 02</span><b>Text-heavy and dull</b>Long single columns of text. Users found the exhibition pictures more engaging than the copy. &ldquo;Man this website is boring.&rdquo;</div>
+          <div class="cs-card"><span class="n">Problem 03</span><b>Key information is hard to find</b>Most people look for hours and admission, and the landing page does not feature the current exhibition. Weak hierarchy makes links hard to find.</div>
+        </div>
+        <p><b>Persona: Marvin, 21, college student.</b> He rarely visits museums except when traveling or when an exhibition catches his eye. He wants to find hours quickly and explore without much planning, and he is frustrated by sites that break on his phone.</p>
+      </section>
+
+      <section class="cs-sec" id="shi-before">
+        <div class="cs-num">03 · The current site</div>
+        <h2>Where we started.</h2>
+        <p>On desktop, the homepage opens with a rotating slider of unrelated news. On a phone, some pages break: on the Education page, button labels split letter by letter over the body text.</p>
+        <div class="cs-shot" data-lb><div class="browser"><i></i><i></i><i></i></div><img src="img/shi/before-desktop.webp" alt="Current sciencehistory.org homepage on desktop" loading="lazy"></div>
+        <div class="cs-cap">sciencehistory.org today · desktop</div>
+        <div class="flows" style="margin-top:28px"><div class="flow"><div class="strip">
+          <figure><div class="phone"><img src="img/shi/before-m-home.webp" alt="Current mobile homepage" loading="lazy"></div><figcaption><span>01</span>Mobile home today</figcaption></figure>
+          <figure><div class="phone"><img src="img/shi/before-m-education.webp" alt="Current mobile Education page with overlapping button text" loading="lazy"></div><figcaption><span>02</span>Education page: text overlaps</figcaption></figure>
+        </div></div></div>
+      </section>
+
+      <section class="cs-sec" id="shi-system">
+        <div class="cs-num">04 · Style guide</div>
+        <h2>Based on the museum's own brand.</h2>
+        <p>We took the colors from the Institute's own website: teal, navy, a chartreuse accent and red, so the redesign still feels like the museum. We use Inter throughout, with a clear type scale for desktop and mobile. The buttons, nav links and filters are Figma components with hover states, so they look and behave the same everywhere.</p>
+        <div class="cs-shot" data-lb><img src="img/shi/style-guide.webp" alt="Style guide: typography, colors, button and icon styles" loading="lazy"></div>
+        <div class="cs-cap">Typography · color palette · buttons with hover states · icons · link hover</div>
+      </section>
+
+      <section class="cs-sec" id="shi-desktop">
+        <div class="cs-num">05 · Desktop</div>
+        <h2>The current exhibition at the top, followed by photo-led cards.</h2>
+        <p>The hero features Fire and Gold, the current exhibition, instead of a slider. Below it, every section uses large photos with short text, and a category tag on each image (Exhibition, Podcast, Tours) tells visitors what they are looking at. The header stays fixed while scrolling, and every button and link changes on hover.</p>
+        <div class="cs-shot" data-lb><div class="browser"><i></i><i></i><i></i></div><img src="img/shi/after-desktop.webp" alt="Redesigned desktop homepage hero" loading="lazy"></div>
+        <div class="cs-cap">Hero: current exhibition, two clear actions</div>
+        <div class="cs-3" style="align-items:start">
+          <div><div class="cs-shot" data-lb><img src="img/shi/d-part1.webp" alt="What's Happening and Exhibitions sections" loading="lazy"></div><div class="cs-cap">What's Happening + Exhibitions</div></div>
+          <div><div class="cs-shot" data-lb><img src="img/shi/d-part2.webp" alt="Upcoming Events section" loading="lazy"></div><div class="cs-cap">Upcoming Events</div></div>
+          <div><div class="cs-shot" data-lb><img src="img/shi/d-part3.webp" alt="Magazine, Collections and footer" loading="lazy"></div><div class="cs-cap">Magazine, Collections, footer</div></div>
+        </div>
+      </section>
+
+      <section class="cs-sec" id="shi-mobile">
+        <div class="cs-num">06 · Mobile</div>
+        <h2>A mobile layout built to fit a phone screen.</h2>
+        <p>The mobile version is built with auto layout on a 4-column grid, so text wraps instead of overlapping. The burger icon opens a menu that drops down from the header, and tapping the X or outside the menu closes it. Cards stack in a single column, exhibitions sit in a 2 by 2 grid, and every button is at least 44px tall.</p>
+        <div class="flows" style="margin-top:34px"><div class="flow">
+          <div class="flow-h"><h4>Mobile prototype</h4><p>Built in Figma, with an interactive menu and hover states.</p></div>
+          <div class="strip">
+            <figure><div class="phone"><img src="img/shi/m-home.webp" alt="Mobile home" loading="lazy"></div><figcaption><span>01</span>Home: the current exhibition first</figcaption></figure>
+            <figure><div class="phone"><img src="img/shi/m-menu.webp" alt="Mobile menu open" loading="lazy"></div><figcaption><span>02</span>Menu drops from the burger</figcaption></figure>
+            <figure><div class="phone"><img src="img/shi/m-featured.webp" alt="What's Happening cards" loading="lazy"></div><figcaption><span>03</span>What's Happening</figcaption></figure>
+            <figure><div class="phone"><img src="img/shi/m-exhibitions.webp" alt="Exhibitions grid" loading="lazy"></div><figcaption><span>04</span>Exhibitions in a 2 by 2 grid</figcaption></figure>
+            <figure><div class="phone"><img src="img/shi/m-events.webp" alt="Upcoming events" loading="lazy"></div><figcaption><span>05</span>Events with category tags</figcaption></figure>
+            <figure><div class="phone"><img src="img/shi/m-stories.webp" alt="Magazine stories" loading="lazy"></div><figcaption><span>06</span>From the Magazine</figcaption></figure>
+            <figure><div class="phone"><img src="img/shi/m-footer.webp" alt="Footer with hours and newsletter" loading="lazy"></div><figcaption><span>07</span>Hours, links and newsletter</figcaption></figure>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="cs-sec" id="shi-ab">
+        <div class="cs-num">07 · A/B versions</div>
+        <h2>Two versions of the same page.</h2>
+        <p>We built two complete versions to compare: Version A with centered headers and a support band, and Version B aligned to the grid with category tags on the photos.</p>
+        <div class="cs-2">
+          <div><div class="cs-shot" data-lb><div class="browser"><i></i><i></i><i></i></div><img src="img/shi/version-a.webp" alt="Version A" loading="lazy"></div><div class="cs-cap">Version A · centered</div></div>
+          <div><div class="cs-shot" data-lb><div class="browser"><i></i><i></i><i></i></div><img src="img/shi/version-b.webp" alt="Version B" loading="lazy"></div><div class="cs-cap">Version B · aligned to the grid</div></div>
+        </div>
+      </section>
+
+      <section class="cs-sec" id="shi-iterate">
+        <div class="cs-num">08 · Critique &amp; iterations</div>
+        <h2>30 critique comments, and the changes they led to.</h2>
+        <p>Classmates left comments directly in Figma at two stages, on the low-fi wireframes and on the second hi-fi version. Each change in the final design came from one of these comments.</p>
+        <div class="cs-wrap"><table class="cs-table">
+          <tr><th>Round</th><th>Problem</th><th>What changed</th></tr>
+          <tr><td>Low-fi</td><td>Nothing in the prototype was clickable</td><td>Built a clickable prototype: hover states, fixed header, burger menu</td></tr>
+          <tr><td>Low-fi</td><td>The main call to action looked the same as other buttons</td><td>Filled chartreuse primary vs. outlined secondary buttons</td></tr>
+          <tr><td>Low-fi</td><td>Magazine, podcast and blog links felt disconnected</td><td>A filter row with an active state and hover, on both sizes</td></tr>
+          <tr><td>Low-fi</td><td>Sections and cards felt cramped</td><td>More space between sections, cards and text</td></tr>
+          <tr><td>Hi-fi v2</td><td>Section labels looked like buttons</td><td>Removed the section tags; categories moved onto the photos</td></tr>
+          <tr><td>Hi-fi v2</td><td>Too many extra buttons; the View all link was too small</td><td>Section buttons replaced by red View all links</td></tr>
+          <tr><td>Hi-fi v2</td><td>The background image in the support band felt off</td><td>Removed the support band</td></tr>
+        </table></div>
+      </section>
+
+      <section class="cs-sec" id="shi-next">
+        <div class="cs-num">09 · What's next</div>
+        <h2>Usability testing with real visitors.</h2>
+        <ol class="cs-steps">
+          <li><b>Test A vs. B</b>Time how long first-time visitors take to find the hours and the current exhibition.</li>
+          <li><b>Remaining feedback</b>Rounded button corners, larger buttons and a shorter mobile scroll.</li>
+          <li><b>More pages</b>Apply the system to Visit, Exhibitions and Events.</li>
+          <li><b>Accessibility check</b>Contrast, focus states and screen reader labels.</li>
+        </ol>
+        <p style="margin-top:28px"><a href="https://www.figma.com/proto/4rxpZsZxIyPj5rQUd9m98F/Science-History-Museum?page-id=206%3A73&amp;node-id=212-76&amp;starting-point-node-id=212%3A76" target="_blank" rel="noopener"><b>Desktop prototype ↗</b></a> &nbsp;·&nbsp; <a href="https://www.figma.com/proto/4rxpZsZxIyPj5rQUd9m98F/Science-History-Museum?page-id=206%3A73&amp;node-id=212-278&amp;starting-point-node-id=212%3A278" target="_blank" rel="noopener"><b>Mobile prototype ↗</b></a></p>
+        <p class="gd-credit" style="font-size:13px;color:#777">Student project, not affiliated with the Science History Institute. Photos and logo © Science History Institute, used for this class redesign.</p>
+      </section>
+    </div>
+  </div>
+</article>
+<div class="lb" id="lb"><img alt=""></div>
+</template>
+
 <script>
 /* =====================================================================
    EDIT YOUR WORK HERE.
@@ -719,6 +872,12 @@ const PROJECTS = [
     cover:"img/sfs/cover.webp", hero:"", layout:"case",
     lead:"", scope:["Research","UX/UI Design","AI Prototype"], rows:[], story:[], rows2:[],
   },
+  {
+    id:"science-history", title:"Museum Web Redesign", short:"Museum Web Redesign", year:"2026", motif:"ab",
+    c:{bg:"#000000", fg:"#FFFFFF", a:"#FFFFFF", b:"#EDEDED", c:"#4A4A4A"},
+    cover:"img/shi/cover.webp", hero:"", layout:"case",
+    lead:"", scope:["UX Research","A/B Testing","UI Design","Prototyping"], rows:[], story:[], rows2:[],
+  },
   {id:"salt",title:"Salt",titleImg:"img/salt/wordmark-w.webp",year:"2026",layout:"gd",cover:"img/salt/wall.webp",c:{bg:"#000000",fg:"#FFFFFF"},fullLead:true,lead:"Inspired by the salt fields of Camargue, Southern France, SALT combines traditional Provençal flavors with modern dining. Our playful salt farmer mascot pays tribute to the region’s heritage while bringing personality to SALT’s minimalist visual identity. Featured across menus, packaging, and branding, he creates a fun, welcoming, and recognizable experience.",scope:["Naming","Brand Identity","Mascot Illustration","Menu & Print","Merch & 3D"],tools:"Illustrator · Photoshop · InDesign · Procreate · Rhino",narrow:false,rows:[],story:[],blocks:[{"t": "rows", "rows": [[{"src": "img/salt/wall.webp", "r": 1.5}], [{"src": "img/salt/logo.webp", "r": 1.0}, {"src": "img/salt/face.webp", "r": 1.0}]]}, {"t": "text", "h": "Get to Know Our Mascot", "p": "Our mascot is half salt farmer, half French server. He has the wide-brimmed hat of the Camargue farmers who have harvested salt for generations, and the black coat and bow tie of a classic French server."}, {"t": "rows", "rows": [[{"src": "img/salt/poster-fish.webp", "r": 0.6663}, {"src": "img/salt/poster-souffle.webp", "r": 0.6667}, {"src": "img/salt/poster-cheers.webp", "r": 0.6663}]]}, {"t": "rows", "rows": [[{"src": "img/salt/aframe.webp", "r": 1.3333}], [{"src": "img/salt/sign.webp", "r": 1.5}, {"src": "img/salt/cap.webp", "r": 1.0503}]]}, {"t": "text", "h": "One Front, Three Menus", "p": "The menu is a postcard: every menu shares the same front, with the salt farmer climbing the salt mounds and a Salt stamp. The backs change for each menu: food, drinks and dessert, each with its own color and a different farmer hiding in the corner."}, {"t": "rows", "rows": [[{"src": "img/salt/menu-front.webp", "r": 1.4126}, {"src": "img/salt/menu-food.webp", "r": 1.4085}], [{"src": "img/salt/menu-drinks.webp", "r": 1.406}, {"src": "img/salt/menu-dessert.webp", "r": 1.4126}]]}, {"t": "text", "h": "The Website", "p": "A simple site for menus, contact and reservations, built around the same black, white and script look."}, {"t": "rows", "rows": [[{"src": "img/salt/website.webp", "r": 1.604, "screen": {"v": "img/salt/web-hero.mp4", "poster": "img/salt/web-hero-poster.webp", "box": [10.766, 14.871, 77.591, 70.141], "over": ["img/salt/web-tagline.png", 12.409, 74.063, 26.46]}}]]}, {"t": "text", "h": "Brand Elements", "p": "A set of hand-drawn characters used across the brand."}, {"t": "rows", "rows": [[{"src": "img/salt/elements.webp", "r": 1.4827}]]}, {"t": "embed", "src": "interactive/salt-mascot.html", "label": "Live: the animated mascot", "hint": "Move your cursor near him \u00b7 click him", "h": "min(70vh,640px)"}, {"t": "text", "h": "Salt & Pepper", "p": "The mascot as a 3D-modeled salt and pepper shaker set, with a black coat for one and a white coat for the other. Salt pours from the holes in his hat."}, {"t": "rows", "rows": [[{"src": "img/salt/shakers.webp", "r": 1.5186}]]}, {"t": "embed", "src": "interactive/salt-shaker.html", "label": "Live: 3D shaker", "hint": "Drag to turn him", "h": "min(80vh,720px)"}]},
   {id:"is-it-finished",title:"Is It Finished?",short:"Is It Finished? (Interactive)",year:"2026",layout:"gd",embed:"interactive/is-it-finished.html",cover:"img/iif/tile-finished.webp",coverPos:"center 30%",c:{bg:"#000000",fg:"#FFFFFF"},lead:"is an interactive poster built on the Oblique Strategy card \u201cIs it finished?\u201d, made for a fictional exhibition of works in progress. Your cursor decides when it's done.",scope:["Interactive Poster","Custom Lettering","Type System"],tools:"Photoshop · Illustrator · Custom typeface · Vibe coding (Claude)",narrow:false,rows:[[{"src":"img/iif/start.webp","r":0.75},{"src":"img/iif/mid.webp","r":0.75},{"src":"img/iif/end.webp","r":0.75}]],story:[]},
   {id:"la-traviata",title:"La Traviata",short:"La Traviata Poster",year:"2026",layout:"gd",cover:"img/gd/poster-mock.webp",c:{bg:"#000000",fg:"#FFFFFF"},lead:"is an opera poster for Verdi's La Traviata. A skull inside a clock stands for Violetta's limited time and fading life.",scope:["Poster Design", "Symbol", "Typography"],tools:"Illustrator \u00b7 Photoshop",narrow:false,rows:[[{"src": "img/gd/poster-mock.webp", "r": 1.4286}],[{"src": "img/gd/poster-1.webp", "r": 0.7059}]],story:[]},
@@ -730,20 +889,6 @@ const PROJECTS = [
   {id:"album-cover",title:"Album Cover",year:"2026",layout:"gd",cover:"img/gd/album-mock.webp",c:{bg:"#000000",fg:"#FFFFFF"},lead:"is a cover for Piano Sonata No. 1 in F minor: II. Adagio, a calm, emotional classical piece, built to feel timeless and modern at once.",scope:["Album Art", "Photo Compositing", "Typography"],tools:"Photoshop",narrow:false,rows:[[{"src": "img/gd/album-mock.webp", "r": 1.0}],[{"src": "img/gd/album-2.webp", "r": 1.0}]],story:[]},
   {id:"phucs-story",title:"Phuc's Story",short:"Phuc's Story (Documentary)",year:"2025",layout:"gd",yt:"17kEkbEIrBg",cover:"img/doc/thumb.webp",c:{bg:"#000000",fg:"#FFFFFF"},lead:"is a short documentary about studying abroad. Phuc shares his personal experience: the challenges he faced, the opportunities he discovered, and the lessons he learned along the way.",scope:["Documentary","Filming","Editing"],tools:"Premiere Pro · After Effects",narrow:false,rows:[[{"src": "img/doc/street.webp", "r": 2.275}], [{"src": "img/doc/interview.webp", "r": 2.275}, {"src": "img/doc/laundry.webp", "r": 2.279}], [{"src": "img/doc/elevator.webp", "r": 2.275}, {"src": "img/doc/interview2.webp", "r": 2.275}]],story:[]},
   {id:"icons-pattern",title:"Icons & Pattern",year:"2026",layout:"gd",cover:"img/gd/icons-tote.webp",c:{bg:"#000000",fg:"#FFFFFF"},lead:"is a set of animal icons that becomes a repeating pattern. Each group member drew one icon; mine was the clown fish.",scope:["Iconography", "Pattern Design", "Mockup"],tools:"Illustrator \u00b7 Photoshop",narrow:false,rows:[[{"src": "img/gd/icons-tote.webp", "r": 1.5}], [{"src": "img/gd/icons-hoodie.webp", "r": 0.75}, {"src": "img/gd/icons-pattern.webp", "r": 1.0}], [{"src": "img/gd/icons-clownfish.webp", "r": 1.0}, {"src": "img/gd/icons-seahorse.webp", "r": 1.0}, {"src": "img/gd/icons-clam.webp", "r": 1.0}]],credit:"Icons: clown fish by Bob Duong \u00b7 seahorse by Delia Riley \u00b7 clam by Riley Ivanitski.",story:[{"h": "One Style, Many Hands", "p": "Every icon was built in Illustrator with Shape Builder and Pathfinder, keeping one consistent style across the set. I combined my clown fish with the group's icons and played with scale, rotation and spacing until the pattern felt balanced, then tested it on tote bag and hoodie mockups in Photoshop."}]},
-  {
-    id:"science-history", title:"Museum Web Redesign", short:"Museum Web Redesign", soon:true, year:"2026", motif:"ab",
-    c:{bg:"#000000", fg:"#FFFFFF", a:"#FFFFFF", b:"#EDEDED", c:"#4A4A4A"},
-    cover:"img/soon.webp", hero:"",
-    lead:"website redesign, a team UX/UI project using A/B testing to find out what actually helps visitors plan a trip and explore the collection.",
-    scope:["UX Research","A/B Testing","Wireframing","UI Design"],
-    rows:[
-      [{w:40,label:"Research board (FigJam)",src:""},{w:30,label:"Version A",src:""},{w:30,label:"Version B",src:""}],
-    ],
-    story:[
-      {h:"Two Answers to One Question", p:"Working as a team, we mapped the current site in FigJam, pulled out the friction points, and built competing versions of key pages. Each pair was tested head-to-head so design decisions came from what visitors did, not what we assumed they'd do."},
-    ],
-    rows2:[[{w:50,label:"Low-fi wireframes",src:""},{w:50,label:"Final homepage",src:""}]],
-  },
   {
     id:"myopia", title:"The Myopia Project", soon:true, year:"2026", motif:"lens",
     c:{bg:"#FFFFFF", fg:"#000000", a:"#000000", b:"#FFFFFF", c:"#9A9A9A"},
